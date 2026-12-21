@@ -1,0 +1,15 @@
+# Backend API
+fastapi
+uvicorn
+pydantic
+python-dotenv
+httpx
+
+# AI & ML
+sentence-transformers
+numpy
+scikit-learn
+
+# Optional - Streamlit demo
+streamlit
+requests
