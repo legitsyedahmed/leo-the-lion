@@ -208,13 +208,6 @@ leo-the-lion/
 - **Omar Abbasi**
 
 ---
-
-## 📄 License
-
-MIT License — feel free to build upon Leo.
-
----
-
 <p align="center">
   <strong>🦁 Leo the Lion — because every cub deserves a friend.</strong>
 </p>
